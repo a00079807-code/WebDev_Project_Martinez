@@ -79,7 +79,7 @@ body {
     background-size: cover;
     background-position: center;
 }
-#ABOUT_PAGE {
+#ABOUT_PAGE, #CONTACTS {
     display: inline-block; /* Allows padding and sizing to work properly */
     padding: 2rem 4rem;    /* Expands the clickable area around the text */
   
@@ -87,7 +87,7 @@ body {
 
     background-color: #626262; /* High-contrast background color */
     color: #ffffff;        /* High-contrast text color */
-    
+ 
 }
 a:hover{
     color: aquamarine;

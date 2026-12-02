@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - Snow Trails Travel Agency</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <nav id="ABOUT_PAGE">
+        <a href="index.html">Main</a>
+        <a href="about.html">About Page</a>
+    </nav>
+    <head>
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <main>
+        <h1>Contact Us</h1>
+            <form id="contact-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="John Javaskript" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="SmthSmth@example.com" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="124-533-752" pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="5" placeholder="Type your message here." required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="status-message"></p>
+</main>
+    <script src="main.js"></script>
+</body>
+</html>
